@@ -1,0 +1,13 @@
+name = "Customizable Player Models (Fabric)"
+filename = "CustomPlayerModels-Quilt-1.20-0.6.16b.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0eae6d4818f9ddfd650576a1c15426d92921e249"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5230693
+project-id = 440597

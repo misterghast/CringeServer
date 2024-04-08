@@ -6,8 +6,18 @@ hash = "b7750fd27c8cb35d0cdbb0347e40cdbbbfdb4a08f24855c6803e7a69e1f06665"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "0d72044f88935675985397478ca839878bfbf03feab46e9667e81d4c955ae68d"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9b9cba3fa724134f59e95816e95b980fe9bc6f30798351f9b0628d463fecda3b"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "ab6a6dc2a3fa157464f0294d8b5d3e6b8b882c9b520c7f7e0ca8329094ed1dfa"
 metafile = true
 
 [[files]]
@@ -31,6 +41,11 @@ hash = "a89dfcc985612a275975d4823a24fc3dceb244bacb2e8f81bd459283bf1b9fe9"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-fight-or-flight.pw.toml"
+hash = "e6dc6258b74e2caa896fdf4a56f16893721806061fc143bc5867be186f5f35ee"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon.pw.toml"
 hash = "272b13df72b20273dee42882fb856b7168a74db9f998935d6f239a2ddce982a5"
 metafile = true
@@ -48,6 +63,11 @@ metafile = true
 [[files]]
 file = "mods/cull-leaves.pw.toml"
 hash = "86d5d686ebe5078b2058260f3fcf7c987a07ff00144514af0789c8e4c71c6d7d"
+metafile = true
+
+[[files]]
+file = "mods/custom-player-models-fabric.pw.toml"
+hash = "4cc46bba492b9e780d8821af11600ac3ce65bbef8118e39b3f50b81e888b2fe1"
 metafile = true
 
 [[files]]
@@ -86,6 +106,11 @@ hash = "e4388a72b0660fb6803a56bb2c0e1f30aec77d85ea457b637e1e3f2b06cb195c"
 metafile = true
 
 [[files]]
+file = "mods/fossilmon.pw.toml"
+hash = "1d6e1c99744c0a7e43bfdc79c1e0b8b39b26fa42f064bee36683045d1c660cd8"
+metafile = true
+
+[[files]]
 file = "mods/freecam.pw.toml"
 hash = "81cb55170d352d0e7786b5a3f7c6f2ceeecd1f52c4559ee423598b4d62e10af6"
 metafile = true
@@ -93,6 +118,11 @@ metafile = true
 [[files]]
 file = "mods/fullbright.pw.toml"
 hash = "d3f43dcf2fda7ae6e0baabde4554522daca75f9da363c3eff7fdfa2a7f6d6faa"
+metafile = true
+
+[[files]]
+file = "mods/gym-badges.pw.toml"
+hash = "c333b507d780cba7c54569401acbf9e4e02c7c0a78fb645379b7a48773486427"
 metafile = true
 
 [[files]]
@@ -163,4 +193,9 @@ metafile = true
 [[files]]
 file = "mods/trinkets.pw.toml"
 hash = "b2e02d1210f025b905299bfc88f895058640158343322641aca2c4875622c992"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "086f56d0a3c8f1a7b289b9949d7de08362f717295d89f0db0d13421ec860a453"
 metafile = true
