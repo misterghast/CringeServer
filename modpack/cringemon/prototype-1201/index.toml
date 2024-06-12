@@ -242,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/open-loader.pw.toml"
-hash = "ec277331d582b3e88b3f6bed3a77f4f526689680507d718f76a1d0fd03ffcf54"
+hash = "17cc773569c744337e9fab6fe985250d99e5da338565289c9e8e5164eca79c13"
 metafile = true
 
 [[files]]
