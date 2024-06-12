@@ -1,6 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/openloader/data/vegan-drops.pw.toml"
+hash = "1eb6f393a917b4a05a52e14c8969c6805549109175de61a01c3d8f2b20e2fcc3"
+metafile = true
+
+[[files]]
+file = "config/openloader/data/vegan-hostile-drops.pw.toml"
+hash = "f6709661e4ca0d81887836609644efbfa2c5282c430a11e588e2e9e3fc563042"
+metafile = true
+
+[[files]]
 file = "mods/adorn.pw.toml"
 hash = "b7750fd27c8cb35d0cdbb0347e40cdbbbfdb4a08f24855c6803e7a69e1f06665"
 metafile = true
@@ -166,6 +176,11 @@ hash = "fb66ee96cf8bb97318f621112bf35f1902a17deb286d9fde31c2ce72c63e60d7"
 metafile = true
 
 [[files]]
+file = "mods/hexcasting.pw.toml"
+hash = "033c421427adb747e702e66e6447e2854c1f7328d0d77d30e74e7c006535b08a"
+metafile = true
+
+[[files]]
 file = "mods/inmis.pw.toml"
 hash = "feefe07278b869d769f1f679c89f9e37056558802cf16d0f96f79759ac372ba8"
 metafile = true
@@ -236,6 +251,11 @@ hash = "89e5cab6f92dbcfd6c2c058fc9381869fde193a431c284dbb828833e881cd344"
 metafile = true
 
 [[files]]
+file = "mods/paucal.pw.toml"
+hash = "59359459a089dee9965f7a749a02f27d8259a202f671577edee706118091502e"
+metafile = true
+
+[[files]]
 file = "mods/qsl.pw.toml"
 hash = "5a6df3930d69602402cd13bf860195ac44680e2d4556e8d1254ae730fcb4b0f9"
 metafile = true
@@ -279,3 +299,7 @@ metafile = true
 file = "mods/waystones.pw.toml"
 hash = "086f56d0a3c8f1a7b289b9949d7de08362f717295d89f0db0d13421ec860a453"
 metafile = true
+
+[[files]]
+file = "toadd.txt"
+hash = "e1aac38137b11d3a570e38dadce1c77105ff4bb679495249f1c7ee179ebbe92d"
