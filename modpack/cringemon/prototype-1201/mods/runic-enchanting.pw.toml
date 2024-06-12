@@ -1,0 +1,13 @@
+name = "Runic Enchanting"
+filename = "runic_enchanting-1.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GkpgRKV2/versions/sEmrnI7V/runic_enchanting-1.1%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "cdb8eb0b1dd1249c086d0075647a55ef61b60702"
+
+[update]
+[update.modrinth]
+mod-id = "GkpgRKV2"
+version = "sEmrnI7V"

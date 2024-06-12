@@ -1,0 +1,10 @@
+name = "Vegan Hostile Drops"
+filename = "veganhostiledrops.zip"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/DdBU59wi/versions/JiPYqen2/Hostile%20Mob%20Drops%20v1.1%20%281.20-1.20.4%29.zip"
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "C8B8F5F242A0E29F7469D750E7F84BF304C9B5B09D3119B1E2A4D0A53E10F7D6"
