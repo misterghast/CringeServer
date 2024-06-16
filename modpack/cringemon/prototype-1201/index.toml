@@ -296,6 +296,11 @@ hash = "fe5794b13d3fa7cd4e69184d3360b7fcb3ef497ea745d5d3866db92479542b01"
 metafile = true
 
 [[files]]
+file = "mods/squaremap.pw.toml"
+hash = "c2577c21229039b082fa02bf8dda9cd5782bba7598032f083aa1f8a6327853ad"
+metafile = true
+
+[[files]]
 file = "mods/starlight.pw.toml"
 hash = "51c2907ec783c2df038d0aabe320521d3f14e72565d1a1c9ef1f8c67051c0a00"
 metafile = true
