@@ -271,6 +271,11 @@ hash = "41717d9673f881ede2667a432def3191527358c6412011ad12a2283e114826ad"
 metafile = true
 
 [[files]]
+file = "mods/qkl.pw.toml"
+hash = "47217cc1489533f668d622f2078351a61873be573311a9a94be7293328a849a7"
+metafile = true
+
+[[files]]
 file = "mods/qsl.pw.toml"
 hash = "c94b68658f3158a44d5e95a606aa08628cd2b80a50fe45d26d5679205a77e4d1"
 metafile = true
@@ -313,6 +318,11 @@ metafile = true
 [[files]]
 file = "mods/trinkets.pw.toml"
 hash = "b2e02d1210f025b905299bfc88f895058640158343322641aca2c4875622c992"
+metafile = true
+
+[[files]]
+file = "mods/trowel.pw.toml"
+hash = "dfad28947fdc326b7e1e63be5edede0bdbcb38452fa5d45054d876398f2adc0d"
 metafile = true
 
 [[files]]
