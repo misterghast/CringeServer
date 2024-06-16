@@ -7,6 +7,12 @@ url = "https://cdn.modrinth.com/data/zQqsEeqy/versions/PFWiA3fE/rolling-down-in-
 hash-format = "sha1"
 hash = "4d19a8580d4d4b8faf8da56b21c99537d330b035"
 
+[option]
+optional = true
+default = false
+description = """Enables more complicated and interactive swimming, including rolling 
+from side to side. As a side effect, makes swimming harder."""
+
 [update]
 [update.modrinth]
 mod-id = "zQqsEeqy"

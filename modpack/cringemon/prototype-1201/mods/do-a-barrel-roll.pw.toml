@@ -7,6 +7,11 @@ url = "https://cdn.modrinth.com/data/6FtRfnLg/versions/iKLtnuLB/do_a_barrel_roll
 hash-format = "sha1"
 hash = "96c639f2066944954b66505a3b4a90629ff5ebff"
 
+[option]
+optional = true
+default = false
+description = "Makes Elytra flight more interactive and flight sim like (and also more difficult sadly...)"
+
 [update]
 [update.modrinth]
 mod-id = "6FtRfnLg"

@@ -1,0 +1,13 @@
+name = "Cobblemon Resource Pack Mod Addon (VinnyStalck)"
+filename = "Cobblemon_Resource_Modded_PackAddon.zip"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "45C1BCECF3631B1F25CCAF12C88D0B21DCF13D1F5D399E46EA324BE544DB449C"
+url = "https://cdn.modrinth.com/data/5DF3hBIs/versions/IcYGP8KT/Cobblemon%20Interface%20Modded%20v1.4.0.zip"
+
+[option]
+optional = true
+default = true
+description = "Makes game interface (inventory and such) more pokemon-y."

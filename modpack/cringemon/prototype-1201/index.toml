@@ -11,6 +11,16 @@ hash = "f6709661e4ca0d81887836609644efbfa2c5282c430a11e588e2e9e3fc563042"
 metafile = true
 
 [[files]]
+file = "config/openloader/resources/cobblemon_modded_pack.pw.toml"
+hash = "9bcbaa297662c54945b3980a212cabf66569a1622e9c620e79a50b1f198def39"
+metafile = true
+
+[[files]]
+file = "config/openloader/resources/cobblemon_pack.pw.toml"
+hash = "c4ae5d5d77ea1df2ad97c975e0c3a6f8ddc60ad16ba5cc433e58910650711487"
+metafile = true
+
+[[files]]
 file = "mods/adorn.pw.toml"
 hash = "b7750fd27c8cb35d0cdbb0347e40cdbbbfdb4a08f24855c6803e7a69e1f06665"
 metafile = true
@@ -112,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/do-a-barrel-roll.pw.toml"
-hash = "577bb19456260cbf7c6dcf07be2a20e2171c6398917c984cc0dbe2bf1083059c"
+hash = "f56e99a312fa48a9292e16e4b97e477922ab4fac6a9d7682dcb8343c318ecf86"
 metafile = true
 
 [[files]]
@@ -182,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexcasting.pw.toml"
-hash = "033c421427adb747e702e66e6447e2854c1f7328d0d77d30e74e7c006535b08a"
+hash = "ba4ba3b9111f6f89700ba7765bf43aef4e2dcf106b79e529974ddf9a7acdc0d7"
 metafile = true
 
 [[files]]
@@ -257,7 +267,7 @@ metafile = true
 
 [[files]]
 file = "mods/paucal.pw.toml"
-hash = "f68ba1a1d6b0c25dc9b28ba50af4dd6d53c892fc73632650bb76b9628a4662b5"
+hash = "41717d9673f881ede2667a432def3191527358c6412011ad12a2283e114826ad"
 metafile = true
 
 [[files]]
@@ -272,12 +282,17 @@ metafile = true
 
 [[files]]
 file = "mods/rolling-down-in-the-deep.pw.toml"
-hash = "f9d57c066b44e446e07b6f0d47f568def4a82d68a42e72bc86edd696332ac90d"
+hash = "2b73eb3828f2b21028131a952b99dce865ab4c7b32c928543eb8b7710d6b8939"
 metafile = true
 
 [[files]]
 file = "mods/runic-enchanting.pw.toml"
 hash = "fe5794b13d3fa7cd4e69184d3360b7fcb3ef497ea745d5d3866db92479542b01"
+metafile = true
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "51c2907ec783c2df038d0aabe320521d3f14e72565d1a1c9ef1f8c67051c0a00"
 metafile = true
 
 [[files]]
