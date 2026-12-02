@@ -1,0 +1,13 @@
+name = "Packages"
+filename = "packages-1.21.1-neoforge-2026.08.29.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/10DZYVis/versions/2b9c5nx3/packages-1.21.1-neoforge-2026.08.29.jar"
+hash-format = "sha512"
+hash = "d14239e2b416283204539258d5f8655a19c74e1bc227711097fcfef9a5d4083b90e91a1adf82b3fdf60fd531bbd3b52183ffa2c92f47d40bcb108a9a4a002d2e"
+
+[update]
+[update.modrinth]
+mod-id = "10DZYVis"
+version = "2b9c5nx3"

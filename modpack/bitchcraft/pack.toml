@@ -1,0 +1,13 @@
+name = "Bitchcraft"
+author = "Ghast & Co"
+version = "0.1.9"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0e9a191307ba59324ec2724ef135c2f0760d432310ce4f40c8c7f906ef2b08a2"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
