@@ -239,7 +239,7 @@ metafile = true
 
 [[files]]
 file = "mods/spectrum.pw.toml"
-hash = "6691fc26d7499b081f03f388e40316cc192c3422f02c4827e27d19cfb123e9fb"
+hash = "f812439ade94604e7f2f19e18a302294d6f48676222c945f88da52673c413e32"
 metafile = true
 
 [[files]]
