@@ -223,6 +223,11 @@ hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
+file = "mods/quark.pw.toml"
+hash = "2b05d3abd5691664ab4c0914f420bcced2fb3097514810e709992a7b5b0f8738"
+metafile = true
+
+[[files]]
 file = "mods/revelationary.pw.toml"
 hash = "3bd4aaa90ea0abc4f32efd977c3f575fda2b236c225716ad2c0d451bd0cfa46c"
 metafile = true
@@ -270,4 +275,9 @@ metafile = true
 [[files]]
 file = "mods/vanity.pw.toml"
 hash = "678ffbe44007654fa572af716c884f604a1368f23959f09740c8cf3701373186"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
